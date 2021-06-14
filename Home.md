@@ -12,3 +12,7 @@ Naming conventions:
 * xa: Sound/music
 
 The parser specifically edits .nbl and .afs files. Other tools exist for .adx files already.
+
+For reference purposes:
+* The filenames in the DATA directory for the original Phantasy Star Universe are a straight MD5 hash of the original filename.
+* The filenames in the DATA directory for Ambition of the Illuminus are an MD5 of the filename with any instance of `.` replaced with `a`, so for instance, `ga_tbl.nbl` is converted to `ga_tblanbl` before being hashed.
