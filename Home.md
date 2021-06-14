@@ -1,9 +1,8 @@
 # Modifying Phantasy Star Universe (and Ambition of the Illuminus)
 
 File lists:
-v1: https://github.com/Agrathejagged/tenora-works/wiki/PSU-v1-filelist
-
-AotI: https://github.com/Agrathejagged/tenora-works/wiki/PSU-AotI-filelist
+* v1: https://github.com/Agrathejagged/tenora-works/wiki/PSU-v1-filelist
+* AotI: https://github.com/Agrathejagged/tenora-works/wiki/PSU-AotI-filelist
 
 Naming conventions:
 * xf_sn: Map files.
